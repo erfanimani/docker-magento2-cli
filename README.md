@@ -19,6 +19,8 @@ If you're building the image on ARM architecture, run the following instead to e
 
 ## Changelog
 
+8.4-2: Updated PHP to 8.4.18, Composer to 2.9.5 and installed PHP FTP extension.
+
 8.4-1: Updated PHP to 8.4.17 and Composer to 2.9.4.
 
 8.3-1: Updated PHP to 8.3.6 and Composer to 2.7.6.
