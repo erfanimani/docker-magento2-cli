@@ -1,4 +1,4 @@
-FROM php:8.4
+FROM php:8.5
 
 WORKDIR /app
 
@@ -25,7 +25,6 @@ RUN docker-php-ext-install \
   bcmath \
   gd \
   intl \
-  opcache \
   pdo_mysql \
   soap \
   xsl \
@@ -34,7 +33,7 @@ RUN docker-php-ext-install \
   ftp
 
 RUN php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"; \
-    php -r "if (hash_file('sha384', 'composer-setup.php') === 'c8b085408188070d5f52bcfe4ecfbee5f727afa458b2573b8eaaf77b3419b0bf2768dc67c86944da1544f06fa544fd47') { echo 'Installer verified'.PHP_EOL; } else { echo 'Installer corrupt'.PHP_EOL; unlink('composer-setup.php'); exit(1); }"; \
+    php -r "if (hash_file('sha384', 'composer-setup.php') === 'c8c37e2f8c0204c6b378c28a7894181507c6fd0d4b2d84eea3afa2c0d53b5da2443a7b202cc6134ae01e73d1a32b93a4') { echo 'Installer verified'.PHP_EOL; } else { echo 'Installer corrupt'.PHP_EOL; unlink('composer-setup.php'); exit(1); }"; \
     php composer-setup.php --install-dir=/usr/local/bin --filename=composer; \
     php -r "unlink('composer-setup.php');";
 
