@@ -19,7 +19,7 @@ If you're building the image on ARM architecture, run the following instead to e
 
 ## Changelog
 
-8.4-4: Updated PHP to 8.5.3 and Composer to 2.11.3.
+8.5-1: Updated PHP to 8.5.13 and Composer to 2.11.3.
 
 8.4-3: Updated PHP to 8.4.27 and Composer to 2.10.3.
 
